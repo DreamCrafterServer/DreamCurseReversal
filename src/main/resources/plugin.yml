@@ -1,0 +1,7 @@
+name: DreamCurseReversal
+version: '${version}'
+
+main: dev.jack4444.DreamCurseReversal.DreamCurseReversal
+api-version: '1.21.11'
+load: STARTUP
+folia-supported: true
